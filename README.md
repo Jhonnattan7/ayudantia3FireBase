@@ -1,2 +1,2 @@
 # ayudantia3FireBase
-Repo para la activdad de la ayudantia de la amteira Desarrollo Web I
+Repo para la actividad de la ayudantia de la materia Desarrollo Web I
